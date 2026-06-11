@@ -89,7 +89,7 @@ export default function Home() {
     <div className="min-h-screen bg-black text-white font-sans selection:bg-sky-500/30">
       
       {/* HERO SECTION */}
-      <section className="relative min-h-[90vh] flex flex-col items-center justify-center overflow-hidden px-6 pt-24 pb-12">
+      <section className="relative min-h-[90vh] flex flex-col items-center justify-center overflow-hidden px-6 pt-16 md:pt-24 pb-8 md:pb-12">
         {/* Efecto de luz de fondo sutil */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-sky-500/5 rounded-full blur-[150px] pointer-events-none" />
         
@@ -187,7 +187,7 @@ export default function Home() {
       </section>
 
       {/* BENTO GRID NAVEGACIÓN */}
-      <section className="relative z-20 max-w-6xl mx-auto px-4 md:px-6 pb-32">
+      <section className="relative z-20 max-w-6xl mx-auto px-4 md:px-6 pb-16 md:pb-32">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
           
           <Link to="/ia-local" className="group block">
@@ -273,7 +273,7 @@ export default function Home() {
       </section>
 
       {/* SECCIÓN FUNDAMENTOS (SCROLL) */}
-      <section className="relative border-t border-white/5 bg-black py-32 overflow-hidden">
+      <section className="relative border-t border-white/5 bg-black py-16 md:py-32 overflow-hidden">
         {/* Luz de fondo sutil */}
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-sky-500/5 rounded-full blur-[120px] pointer-events-none" />
 
@@ -282,7 +282,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="flex items-center gap-4 mb-16"
+            className="flex items-center gap-4 mb-8 md:mb-16"
           >
             <span className="text-2xl font-semibold text-neutral-600">00</span>
             <div className="h-px bg-neutral-800 flex-1" />
@@ -327,13 +327,13 @@ export default function Home() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="flex items-center gap-4 mt-24 mb-12"
+            className="flex items-center gap-4 mt-16 md:mt-24 mb-8 md:mb-12"
           >
             <h3 className="text-2xl font-bold text-white tracking-tight">Ideas clave </h3>
             <div className="h-px bg-white/10 flex-1" />
           </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 md:mb-16">
             {/* Tarjeta 1: Chat vs Agente */}
             <ResponsiveCard 
               icon={Bot}
@@ -382,7 +382,7 @@ export default function Home() {
       </section>
 
       {/* SECCIÓN FUNDAMENTOS PROVOCATIVOS */}
-      <section className="relative border-t border-white/5 bg-black py-32 overflow-hidden">
+      <section className="relative border-t border-white/5 bg-black py-16 md:py-32 overflow-hidden">
         {/* Luz de fondo sutil */}
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-purple-500/5 rounded-full blur-[120px] pointer-events-none" />
 
@@ -391,7 +391,7 @@ export default function Home() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="flex items-center gap-4 mb-16"
+            className="flex items-center gap-4 mb-8 md:mb-16"
           >
             <span className="text-2xl font-semibold text-neutral-600">00</span>
             <div className="h-px bg-neutral-800 flex-1" />
