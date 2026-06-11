@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-black text-neutral-400 font-sans antialiased selection:bg-sky-500/30 selection:text-sky-200 overflow-x-hidden;
+  }
+}
